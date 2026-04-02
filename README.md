@@ -221,6 +221,7 @@ Types of Testing:
 *Tests individual components
 *System Testing
 *Tests complete system workflow
+
 Importance:
 Detect errors early
 Ensure smooth functionality
