@@ -152,7 +152,7 @@ Salesforce provides multiple field types to store different data formats:
 
 12. Data Security – Roles
 
-Roles define the hierarchy in an organization.
+Roles define the hierarchy in an organization
 
 Role Structure:
 Admin (Full access)
