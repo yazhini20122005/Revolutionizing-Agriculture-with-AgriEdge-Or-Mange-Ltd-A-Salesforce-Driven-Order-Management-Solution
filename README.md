@@ -1,4 +1,4 @@
-# Revolutionizing-Agriculture-with-AgriEdge-Or-Mange-Ltd-A-Salesforce-Driven-Order-Management-Solution
+ Revolutionizing-Agriculture-with-AgriEdge-Or-Mange-Ltd-A-Salesforce-Driven-Order-Management-Solution
 1. Abstract
 
 Agriculture remains one of the most critical sectors globally, yet many agricultural businesses continue to rely on manual systems for managing operations. This project proposes a cloud-based solution using Salesforce to streamline agricultural order management for AgriEdge Or-Mange Ltd.
